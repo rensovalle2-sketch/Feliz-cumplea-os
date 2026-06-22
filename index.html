@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Feliz cumpleaños, Antonella</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="title">Feliz cumpleaños número 21, Antonella ❤️</h1>
+      <p class="subtitle">Hoy celebro el día en que llegó al mundo una de las personas más importantes de mi vida.</p>
+      <button id="openGift" class="btn">Abrir mi regalo</button>
+      <p class="hint">Consejo: en móviles usa la orientación vertical para mejor experiencia.</p>
+    </section>
+
+    <section id="content" class="content hidden">
+      <nav class="menu">
+        <button data-target="carta">📜 Carta para Antonella</button>
+        <button data-target="recuerdos">📸 Nuestros recuerdos</button>
+        <button data-target="veintiuno">💌 21 cosas que amo de ti</button>
+        <button data-target="cancion">🎵 Nuestra canción</button>
+        <button data-target="suenos">⭐ Nuestros sueños</button>
+        <button data-target="sorpresa">🎁 Sorpresa final</button>
+      </nav>
+
+      <section id="carta" class="panel active">
+        <h2>📜 Carta</h2>
+        <div class="card">
+          <div id="typedCarta" class="typed">
+            <!-- Texto con efecto máquina de escribir. Reemplaza este texto por tu carta personalizada en script.js -->
+          </div>
+          <div class="controls">
+            <button id="replayCarta" class="small">Volver a escribir</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="recuerdos" class="panel">
+        <h2>📸 Nuestros recuerdos</h2>
+        <p class="muted">Sustituye las imágenes de ejemplo con tus fotos en la carpeta `assets/` o enlaza desde la nube.</p>
+        <div class="gallery">
+          <!-- Reemplaza los src por tus fotos. Mantén las proporciones y añade más bloques si lo deseas. -->
+          <img src="https://picsum.photos/seed/1/800/600" alt="Recuerdo 1" class="thumb">
+          <img src="https://picsum.photos/seed/2/800/600" alt="Recuerdo 2" class="thumb">
+          <img src="https://picsum.photos/seed/3/800/600" alt="Recuerdo 3" class="thumb">
+          <img src="https://picsum.photos/seed/4/800/600" alt="Recuerdo 4" class="thumb">
+        </div>
+      </section>
+
+      <section id="veintiuno" class="panel">
+        <h2>💌 21 cosas que amo de ti</h2>
+        <ol id="list21" class="list21">
+          <!-- Los 21 mensajes se generan desde script.js -->
+        </ol>
+      </section>
+
+      <section id="cancion" class="panel">
+        <h2>🎵 Nuestra canción</h2>
+        <p class="muted">Puedes reemplazar la URL del audio en <code>script.js</code> por vuestra canción favorita.</p>
+        <audio id="song" controls src=""></audio>
+      </section>
+
+      <section id="suenos" class="panel">
+        <h2>⭐ Nuestros sueños</h2>
+        <div class="dreams">
+          <textarea id="dreamsText" rows="6">Escribe aquí los sueños que quieras construir juntos... (este texto se guarda en localStorage)</textarea>
+        </div>
+      </section>
+
+      <section id="sorpresa" class="panel">
+        <h2>🎁 Sorpresa final</h2>
+        <p class="final">Antonella, gracias por existir. Gracias por cada sonrisa, cada momento y cada recuerdo. Hoy cumples 21 años, pero el verdadero regalo ha sido poder compartir parte de mi vida contigo. Feliz cumpleaños, mi amor. ❤️</p>
+        <button id="revealSecret" class="btn small">Un mensaje del alma</button>
+      </section>
+
+      <section id="secret" class="panel secret hidden">
+        <h2>Un mensaje del alma</h2>
+        <div id="typedSecret" class="typed"></div>
+        <!-- Comentario: aquí va la carta profunda. Puedes editarla en script.js -->
+      </section>
+
+      <aside class="sidebar">
+        <div class="counter">
+          <h3>Tiempo que llevamos juntos</h3>
+          <div class="time" id="timeTogether">— días</div>
+          <label class="muted">Fecha de inicio:</label>
+          <input id="startDate" type="date" />
+          <div class="sidebar-actions">
+            <button id="saveDate" class="small">Guardar</button>
+            <button id="resetDate" class="small ghost">Borrar</button>
+          </div>
+          <p class="muted small">Comentario: ajusta esta fecha para actualizar el contador.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Modal para galería -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">✕</button>
+      <img id="modalImg" src="" alt="Ampliación">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
